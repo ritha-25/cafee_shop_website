@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Caffe</title>
+    <link rel="stylesheet" href="caffe.css">
+</head>
+<body>
+    <header>
+        <div class="logo">
+            <h1>Roast&Co</h1>
+        </div>
+        <nav>
+            <a href="#home">Home</a>
+            <a href="#about">About</a>
+            <a href="#menu">Menu</a>
+            <a href="#contact">Contact</a>
+        </nav>
+        <button id="theme-toggle">Toggle Theme</button>
+    </header>
+    
+    <main>
+        <section id="home" class="hero">
+            <div class="hero-content">
+                <h1>Welcome to Roast&Co</h1>
+                <p>Experience the finest coffee in town</p>
+                <button class="order-button" onclick="order()">Order Now</button>
+                <ul id="order-id"></ul>
+            </div>
+            <div class="hero-image">
+                <img src="image/coffe.webp" alt="Coffee">
+            </div>
+        </section>
+        
+        <section id="about" class="about">
+            <h2>About Us</h2>
+            <p>We are passionate about serving the best coffee. Our beans are sourced from the finest farms around the world.</p>
+        </section>
+        <aside><section id="services" class="services">
+            <h2>Our Services</h2>
+            <div class="service-grid">
+                <div class="service">
+                    <h3>Custom Orders</h3>
+                    <p>Personalized coffee blends</p>
+                </div>
+                <div class="service">
+                    <h3>Delivery</h3>
+                    <p>Fast and reliable delivery</p>
+                </div>
+            </div>
+        </section></aside>
+        <main><section id="why-choose" class="why-choose">
+            <h2>Why Choose Us</h2>
+            <div class="reasons">
+                <div class="reason">
+                    <h3>Quality capuchipo </h3>
+                    <p>quality coffee capuchino and customer is served within veryy limited few time  </p>
+                </div>
+                <div class="reason">
+                    <h3>Expert Baristas and low price</h3>
+                    <p>Skilled baristas</p>
+                </div>
+                <div class="reason">
+                    <h3>Cozy Atmosphere</h3>
+                    <p>Relaxing environment and free wi-di offered</p>
+                </div>
+            </div>
+        </section></main>
+        
+        
+        <section id="menu" class="menu">
+            <h2>Our Menu</h2>
+            <div id="products" class="products-grid">
+
+            </div>
+        </section>
+        
+        <section id="contact" class="contact">
+            <h2>Contact Us</h2>
+            <form id="contact-form">
+                <div class="form-group">
+                    <label for="name">Name:</label>
+                    <input id="name" type="text"  name="name">
+                    <span id="name-error" class="error" ></span>
+                </div>
+                <div class="form-group">
+                    <label for="email">Email:</label>
+                    <input type="email" id="email" name="email">
+                    <span id="email-error" class="error" ></span>
+                </div>
+                <button type="submit">Submit</button>
+            </form>
+        </section>
+    </main>
+    
+    <footer>
+        <p>&copy; Cafe shop website. No copyright.</p>
+    </footer>
+    
+    <script src="caffe.js"></script>
+</body>
+</html>
